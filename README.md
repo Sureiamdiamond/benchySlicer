@@ -1,8 +1,30 @@
+<p align="center"><img src="img/benchy-slicer-og.png" alt="Benchy Slicer" width="720"></p>
+
 # Benchy Slicer
+
+**A 3D-printing slicer that runs entirely in your browser.** Open an STL, 3MF or OBJ file, arrange it, slice it, and get print time, filament use, weight, price and Marlin G-code. Nothing is uploaded: there is no server, no PHP and no database.
+
+**▶ Try it live: [parsabanitaba.ir/slicer](https://parsabanitaba.ir/slicer/)**
+
+### Features
+
+- Load **STL / 3MF / OBJ**, move, rotate and scale models on the bed
+- Cura-like print settings and **printer profiles** (tuned for the Creality Ender-3 V3 SE, works with other Marlin printers)
+- **Supports** (normal and tree), bed adhesion, base
+- **Cut / split** models with connectors, crop
+- **Layer preview** before printing
+- **Price estimate** from filament weight and print time
+- **G-code export**
+- Persian and English UI
+
+**Built with:** JavaScript · Three.js · HTML/CSS · Python build script
+
+---
+
+### فارسی
 
 اسلایسر تحت وب برای [@BenchyPrint](https://www.instagram.com/benchyprint/): فایل STL / 3MF / OBJ را باز کنید، اسلایس کنید و زمان پرینت، مصرف فیلامنت، وزن، قیمت و فایل G-code (Marlin) را بگیرید. کل اسلایس داخل مرورگر کاربر انجام می‌شود و به سرور، PHP یا دیتابیس نیازی ندارد.
 
-A browser-based 3D-print slicer (Persian/English UI) with Cura-like settings, supports (normal/tree), adhesion, split with connectors, crop, base, printer profiles, pricing and G-code export.
 
 ## نسخهٔ زنده (ریشهٔ مخزن)
 
